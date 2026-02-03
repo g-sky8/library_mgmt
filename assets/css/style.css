@@ -1,0 +1,201 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0a0e14;
+  color: #e5e7eb;
+  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background: #0f172a;
+  border-bottom: 1px solid #1f2933;
+}
+
+.top-bar h1 {
+  font-size: 20px;
+}
+
+.top-bar a,
+.top-bar button {
+  background: #00d9ff;
+  color: #000;
+  padding: 8px 14px;
+  border-radius: 5px;
+  border: none;
+  text-decoration: none;
+  font-weight: bold;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+.top-bar a.add-book-btn {
+  background: #00d9ff;
+  color: black;
+  padding: 8px 14px;
+  border-radius: 5px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+}
+.top-bar a.add-book-btn:hover {
+  opacity: 0.9;
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+  padding: 20px;
+}
+
+.filters input,
+.filters select {
+  padding: 8px;
+  background: #111827;
+  border: 1px solid #1f2933;
+  color: white;
+  border-radius: 5px;
+}
+
+.filters button {
+  padding: 8px 14px;
+  background: #00d9ff;
+  color: #000;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.2s ease;
+}
+
+.filters button:hover {
+  background: #00b8e6;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(0, 217, 255, 0.4);
+}
+
+table {
+  width: 95%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  background: #020617;
+}
+
+th, td {
+  padding: 12px;
+  text-align: left;
+}
+
+th {
+  background: #020617;
+  color: #9ca3af;
+  border-bottom: 1px solid #1f2933;
+}
+
+td {
+  border-bottom: 1px solid #111827;
+}
+
+tr:hover {
+  background: #020617;
+}
+
+td a {
+  color: #00d9ff;
+  text-decoration: none;
+  margin-right: 10px;
+}
+
+td a:hover {
+  text-decoration: underline;
+}
+
+.login-box,
+.add-book-box {
+  width: 400px;
+  margin: 100px auto;
+  background: #020617;
+  padding: 30px 25px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 217, 255, 0.2);
+}
+
+.login-box h2,
+.add-book-box h2 {
+  margin-bottom: 25px;
+  color: #00d9ff;
+  font-weight: bold;
+}
+
+.login-box input,
+.add-book-box input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  border: 1px solid #1f2933;
+  background: #111827;
+  color: white;
+  font-size: 14px;
+}
+
+.login-box input:focus,
+.add-book-box input:focus {
+  border-color: #00d9ff;
+  outline: none;
+}
+
+.login-box button,
+.add-book-box button {
+  width: 100%;
+  padding: 10px;
+  background: #00d9ff;
+  color: black;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.login-box button:hover,
+.add-book-box button:hover {
+  background: #00b8e6;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(0, 217, 255, 0.4);
+}
+
+@media (max-width: 768px) {
+  .filters {
+    flex-direction: column;
+  }
+
+  table {
+    width: 100%;
+  }
+}
+
+.filters input[type="number"] {
+  width: 100px;
+  text-align: center;
+}
+
+td form button {
+  all: unset;              /* removes browser default box */
+  color: #00d9ff;          /* same as Edit */
+  cursor: pointer;
+  font-family: inherit;
+}
+
+td form button:hover {
+  text-decoration: underline;
+}
